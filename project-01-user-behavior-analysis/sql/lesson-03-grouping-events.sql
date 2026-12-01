@@ -10,6 +10,12 @@ FROM
     `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
 WHERE
     _TABLE_SUFFIX BETWEEN '20201201' AND '20201207'
+    AND AND event_name IN (
+    'page_view',
+    'view_item',
+    'add_to_cart',
+    'purchase'
+)
 GROUP BY
     event_name
 ORDER BY
