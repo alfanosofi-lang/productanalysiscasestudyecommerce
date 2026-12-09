@@ -66,7 +66,7 @@ The Home page received 23,056 page views from 11,754 unique users.
 
 The Shopping Cart was the second most viewed page, with 8,957 page views from 2,684 unique users.
 
-https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/d440a312fd5fa7dac0f16a50cbffa58e222bbf00/Visualizations/Most%20Common%20User%20Events.png
+![image alt] (https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/d440a312fd5fa7dac0f16a50cbffa58e222bbf00/Visualizations/Most%20Common%20User%20Events.png)
 
 ### 4. Activation Proxy
 
