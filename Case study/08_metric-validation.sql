@@ -1,4 +1,4 @@
--- Lesson 10: Metric Validation
+-- Step 08: Metric Validation
 -- Project: User Behavior Analysis
 -- Dataset: GA4 Public Ecommerce Demo
 -- Objective: Validate purchase metrics and revenue.
