@@ -1,4 +1,4 @@
--- Lesson 9: User Segmentation
+-- STEP 07: User Segmentation
 -- Project: User Behavior Analysis
 -- Dataset: GA4 Public Ecommerce Demo
 -- Objective: Compare user behavior and purchase activity
