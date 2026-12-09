@@ -1,6 +1,6 @@
 -- =========================================================
 -- PROJECT 01: USER BEHAVIOR & CONVERSION ANALYSIS
--- LESSON 08: RETENTION AND COHORT ANALYSIS
+-- STEP 06: RETENTION AND COHORT ANALYSIS
 -- TOOL: GOOGLE BIGQUERY
 -- DATA SOURCE: PUBLIC GA4 ECOMMERCE SAMPLE
 -- =========================================================
