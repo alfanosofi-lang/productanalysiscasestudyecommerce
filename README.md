@@ -64,9 +64,7 @@ Other notable events included:
 
 The Home page received 23,056 page views from 11,754 unique users.
 
-The Shopping Cart was the second most viewed page, with 8,957 page views from 2,684 unique users.
-
-![image alt] (https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/d440a312fd5fa7dac0f16a50cbffa58e222bbf00/Visualizations/Most%20Common%20User%20Events.png)
+The Shopping Cart was the second most viewed page, with 8,957 page views from 2,684 unique 
 
 ### 4. Activation Proxy
 
@@ -125,11 +123,11 @@ Desktop had the largest user population. Tablet had the highest observed purchas
 
 ## Visualizations
 
-<!-- Add these three images here once exported — see notes in the repo cleanup plan:
-1. Funnel chart: Product viewers → Cart users → Purchasers
-2. Retention table/chart: Nov 30 cohort, Weeks 1–4
-3. Device comparison: Users vs purchasers by device
-Save them in a `visualizations/` folder and embed them in this section. -->
+![Most Common User Events](Visualizations/Most%20Common%20User%20Events.png)
+
+![Purchase Funnel – Unique Users](Visualizations/Purchase%20Funnel%20%E2%80%93%20Unique%20Users.png)
+
+![Purchase rate vs. Device](Visualizations/Purchase%20rate%20vs.%20Device.png)
 
 *Visuals in progress: funnel, retention, and device segmentation charts.*
 
