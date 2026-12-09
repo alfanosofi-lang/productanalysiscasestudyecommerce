@@ -1,6 +1,6 @@
 -- =========================================================
 -- PROJECT 01: USER BEHAVIOR & CONVERSION ANALYSIS
--- LESSON 07: FUNNEL ANALYSIS
+-- STEP 05: FUNNEL ANALYSIS
 -- TOOL: GOOGLE BIGQUERY
 -- DATA SOURCE: PUBLIC GA4 ECOMMERCE SAMPLE
 -- =========================================================
