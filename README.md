@@ -136,7 +136,7 @@ https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/c8db3f
 - Purchaser rate: 2.13%
 - Recorded purchase revenue: 39,430.00
 
-- 
+https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/9955485c1468c90cb564fb2a45ad33992320c299/Case%20study/08_metric-validation.sql
 
 ## Visualizations
 
