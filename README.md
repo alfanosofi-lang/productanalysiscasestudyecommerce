@@ -49,6 +49,8 @@ The main behavioral analysis uses December 1–7, 2020. Activation and retention
 - Unique page-view users: 25,000
 - Average page views per user: 5.31
 
+https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/c8db3f90594564224720e21513006c4ed0a33f89/Case%20study/01_grouping-events.sql
+
 ### 2. Event Analysis
 
 The most frequently recorded event was `page_view`, with 132,803 events.
@@ -60,11 +62,15 @@ Other notable events included:
 - Begin-checkout events: 4,749
 - Purchase events: 614
 
+https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/c8db3f90594564224720e21513006c4ed0a33f89/Case%20study/02_ctes-foundation.sql
+
 ### 3. Page-Level Analysis
 
 The Home page received 23,056 page views from 11,754 unique users.
 
 The Shopping Cart was the second most viewed page, with 8,957 page views from 2,684 unique 
+
+https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/c8db3f90594564224720e21513006c4ed0a33f89/Case%20study/03_event-properties.sql
 
 ### 4. Activation Proxy
 
@@ -75,6 +81,8 @@ Using `add_to_cart` as the selected activation action:
 - Seven-day activation proxy rate: 8.45%
 
 This is an ecommerce activation proxy, not a SaaS signup activation rate.
+
+https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/c8db3f90594564224720e21513006c4ed0a33f89/Case%20study/%2004_activation-rate.sql
 
 ### 5. Funnel Analysis
 
@@ -92,6 +100,9 @@ Conversion rates:
 
 This is a simplified event-presence funnel and does not enforce chronological event order.
 
+https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/c8db3f90594564224720e21513006c4ed0a33f89/Case%20study/%2005_funnel-analysis.sql
+
+
 ### 6. Retention Analysis
 
 The November 30 cohort had:
@@ -103,6 +114,8 @@ The November 30 cohort had:
 
 The results suggest that relatively few users returned to perform the selected ecommerce activities in subsequent weeks.
 
+https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/c8db3f90594564224720e21513006c4ed0a33f89/Case%20study/06_retention-and-cohorts.sql
+
 ### 7. Device Segmentation
 
 | Device | Users | Purchasers | Purchase-User Rate |
@@ -113,6 +126,8 @@ The results suggest that relatively few users returned to perform the selected e
 
 Desktop had the largest user population. Tablet had the highest observed purchase-user rate, but its smaller sample requires caution.
 
+https://github.com/alfanosofi-lang/productanalysiscasestudyecommerce/blob/c8db3f90594564224720e21513006c4ed0a33f89/Case%20study/%2007_user-segmentation.sql
+
 ### 8. Purchase Metrics
 
 - Purchase events: 614
@@ -120,6 +135,8 @@ Desktop had the largest user population. Tablet had the highest observed purchas
 - Total unique users: 25,199
 - Purchaser rate: 2.13%
 - Recorded purchase revenue: 39,430.00
+
+- 
 
 ## Visualizations
 
